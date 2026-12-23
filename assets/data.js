@@ -42,6 +42,29 @@
 
 const RESOURCES = [
   {
+    id: "horizongtm",
+    name: "(MLO) Horizon - Gear Tech Mechanic",
+    version: "1.0",
+    status: "online",
+    badge: "NEW",
+    image: "https://dunb17ur4ymx4.cloudfront.net/packages/images/4223980cf4deb1030b25e374a2ba0b52b3c225b4.jpg",
+    category: "MLO",
+    tagline: "1 FloorCloakroom Unlocked YDR logo, so you can change if you want Full Optimized Coords: -1210.31, -637.16, 24.49",
+    frameworks: ["ESX", "QBCore", "QBox"],
+    preview: "https://youtu.be/zIIg6uvUyg4",
+    video: "https://youtu.be/zIIg6uvUyg4",
+    gallery: [
+        "https://dunb17ur4ymx4.cloudfront.net/wysiwyg/1386851/e5a9a7af11bc40bfba32438702285af25fca322e.png",
+        "https://dunb17ur4ymx4.cloudfront.net/wysiwyg/1386851/ab0997ea90716138be50699d5598f5b18936fe57.png",
+        "https://dunb17ur4ymx4.cloudfront.net/wysiwyg/1386851/cf9054e423d035d50931063698c7ac0ddd2a5082.png"
+    ],
+    price: "FREE",
+    date: "2026-12-24",
+    stats: { stars: 0, downloads: 863 },
+    link: "download.html?id=horizongtm",
+    linkLabel: "GET SCRIPT"
+},
+  {
     id: "bablo",
     name: "Bablo Multicharacter",
     version: "1.0",
