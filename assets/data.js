@@ -42,6 +42,29 @@
 
 const RESOURCES = [
   {
+    id: "bablo",
+    name: "Bablo Multicharacter",
+    version: "1.0",
+    status: "online",
+    badge: "NEW",
+    image: "https://img.youtube.com/vi/-R6FWN_rgCA/maxresdefault.jpg",
+    category: "SCRIPT",
+    tagline: "A polished multi-character selection screen for FiveM — cinematic camera scenes, live character peds, premium slot locking, custom spawns, theming and localisation.Cinematic camera scenesLive character pedsPremium slot lockingCustom spawn locations",
+    frameworks: ["ESX", "QBCore", "QBox"],
+    preview: "https://youtu.be/-R6FWN_rgCA?si=thsTG_X1riogwNGd",
+    video: "https://youtu.be/-R6FWN_rgCA?si=thsTG_X1riogwNGd",
+    gallery: [
+        "",
+        "",
+        ""
+    ],
+    price: "FREE",
+    date: "2026-12-24",
+    stats: { stars: 0, downloads: 1125 },
+    link: "download.html?id=bablo",
+    linkLabel: "GET SCRIPT"
+},
+  {
     id: "jotadev",
     name: "Jota Dev Christmas MLO",
     version: "1.0",
